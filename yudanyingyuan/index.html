@@ -1,0 +1,739 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>鱼丹影院_精工观影空间_鱼丹影院放映厅与影音体验</title>
+<meta name="description" content="鱼丹影院打造精工级观影空间，提供高清放映厅、影音体验、企业包场与会员服务，均衡画质与声学细节，让每一次入场成为舒适的沉浸体验。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f5f6e;
+  --brand-2:#14808f;
+  --brand-3:#1aa5b8;
+  --accent:#e8a33d;
+  --ink:#13252b;
+  --ink-2:#41585f;
+  --line:#d8e2e5;
+  --bg:#f5f9fa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,95,110,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-3)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.72rem 1.35rem;border-radius:999px;border:1px solid transparent;
+  background:var(--brand);color:#fff;cursor:pointer;font:inherit;font-weight:600;
+  transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn:hover{background:var(--brand-2);color:#fff;transform:translateY(-2px);box-shadow:0 8px 20px rgba(15,95,110,.25)}
+.btn.ghost{background:transparent;color:var(--brand);border-color:var(--brand)}
+.btn.ghost:hover{background:rgba(15,95,110,.08);color:var(--brand)}
+.btn.accent{background:var(--accent);color:#3a2600}
+.btn.accent:hover{background:#f2b754}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,249,250,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;letter-spacing:.04em;font-size:1.25rem;color:var(--brand)}
+.logo-mark{
+  width:38px;height:38px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,var(--brand-3),var(--brand));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;flex:none;
+}
+.main-nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+.main-nav a{font-weight:600;position:relative;padding:.2rem 0;color:var(--ink)}
+.main-nav a::after{content:"";position:absolute;left:0;bottom:-4px;width:0;height:2px;background:var(--accent);transition:width .25s ease}
+.main-nav a:hover::after,.main-nav a[aria-current="page"]::after{width:100%}
+.nav-toggle{display:none;background:transparent;border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--ink)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,rgba(9,46,55,.94),rgba(15,95,110,.82)),url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{padding:clamp(3.5rem,9vw,7rem) 0 clamp(3rem,7vw,5.5rem);display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3.1rem);line-height:1.25;margin:.4rem 0 1rem;letter-spacing:.01em}
+.hero p{color:#dcecef;max-width:52ch;margin:0 0 1.6rem}
+.eyebrow{display:inline-block;padding:.3rem .85rem;border:1px solid rgba(255,255,255,.4);border-radius:999px;font-size:.8rem;letter-spacing:.12em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;border-top:1px solid rgba(255,255,255,.25);padding-top:1.4rem}
+.hero-stats strong{display:block;font-size:1.55rem;color:#fff}
+.hero-stats span{font-size:.82rem;color:#bcd6da}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(8px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover}
+.hero-card p{font-size:.86rem;color:#cfe6ea;margin:.8rem 0 0}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:70ch;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.5rem,2.6vw,2.1rem);margin:0 0 .6rem;line-height:1.3}
+.section-head p{color:var(--ink-2);margin:0}
+.tag{display:inline-block;font-size:.78rem;letter-spacing:.14em;color:var(--brand);font-weight:700;text-transform:uppercase}
+
+/* feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;align-items:center}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-6px);border-color:var(--brand-3);box-shadow:0 18px 38px rgba(15,95,110,.16)}
+.card h3{margin:.6rem 0 .5rem;font-size:1.12rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin:0}
+.card .icon{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:rgba(26,165,184,.12);color:var(--brand);font-weight:800}
+.card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;margin-bottom:.9rem}
+
+/* filter tabs */
+.tabs{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.5rem}
+.tab{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.5rem 1rem;border-radius:999px;cursor:pointer;font:inherit;font-size:.9rem;
+  transition:.2s;
+}
+.tab:hover{border-color:var(--brand-3);color:var(--brand)}
+.tab.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{color:var(--ink-2);font-size:.95rem;padding:1rem 0;display:none}
+
+/* halls */
+.hall-card{position:relative;overflow:hidden}
+.hall-card .like-row{display:flex;align-items:center;justify-content:space-between;margin-top:1rem;gap:.6rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .85rem;font:inherit;font-size:.85rem;cursor:pointer;display:inline-flex;gap:.35rem;align-items:center;
+  transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand-3);color:var(--brand)}
+.icon-btn.liked{background:rgba(232,163,61,.16);border-color:var(--accent);color:#8a5a00}
+.icon-btn.saved{background:rgba(15,95,110,.12);border-color:var(--brand);color:var(--brand)}
+.meta{font-size:.85rem;color:var(--ink-2)}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1.1rem}
+.timeline li{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:1.1rem 1.2rem;
+}
+.timeline .year{font-weight:800;color:var(--brand);font-size:1.02rem;white-space:nowrap}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:900px}
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.2rem;font:inherit;font-weight:700;
+  cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--ink);
+}
+.faq-q:hover{background:rgba(26,165,184,.06)}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .25s ease}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-2);font-size:.95rem}
+.faq-item.open .faq-a{max-height:400px;padding-bottom:1.1rem}
+
+/* search */
+.search-bar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.search-bar input{
+  flex:1 1 260px;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font:inherit;background:#fff;color:var(--ink);min-width:0;
+}
+.search-bar input:focus{border-color:var(--brand-3);outline:none;box-shadow:0 0 0 3px rgba(26,165,184,.18)}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.news-card{display:flex;flex-direction:column}
+.news-card .date{font-size:.8rem;color:var(--brand-2);letter-spacing:.06em}
+.news-card h3{font-size:1.05rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(115deg,var(--brand),#0b3b46);
+  color:#fff;border-radius:calc(var(--radius) + 6px);
+  padding:clamp(2rem,5vw,3.4rem);display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta h2{margin:0 0 .8rem;font-size:clamp(1.4rem,2.4vw,1.9rem)}
+.cta p{color:#cfe6ea;margin:0 0 1.4rem}
+.cta form{display:flex;flex-wrap:wrap;gap:.7rem}
+.cta input{flex:1 1 180px;padding:.75rem 1rem;border-radius:999px;border:0;font:inherit;min-width:0}
+.form-note{font-size:.82rem;color:#b9d5da;margin-top:.8rem;min-height:1.2em}
+
+/* footer */
+.site-footer{background:#0c2b33;color:#c4dadf;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .9rem;letter-spacing:.05em}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.site-footer a{color:#c4dadf;font-size:.92rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;font-size:.85rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast & back top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.75rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:100;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr}
+  .grid-3,.news-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;gap:0;padding:.4rem 0}
+  .main-nav li{border-top:1px solid var(--line)}
+  .main-nav a{display:block;padding:.85rem 5vw}
+  .grid-3,.grid-2,.news-grid,.footer-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr;gap:.6rem}
+  .timeline li{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"MovieTheater",
+  "name":"鱼丹影院",
+  "description":"鱼丹影院是专注精工放映与声学体验的品牌影院，提供高清放映厅、影音体验、企业包场与会员服务。",
+  "url":"https://www.yudancinema.example",
+  "telephone":"400-800-1666",
+  "priceRange":"¥¥",
+  "address":{"@type":"PostalAddress","addressCountry":"CN","addressLocality":"杭州","addressRegion":"浙江","streetAddress":"滨江区江陵路188号"},
+  "openingHours":"Mo-Su 09:00-23:30",
+  "amenityFeature":[
+    {"@type":"LocationFeatureSpecification","name":"杜比全景声放映厅","value":true},
+    {"@type":"LocationFeatureSpecification","name":"激光高亮放映","value":true},
+    {"@type":"LocationFeatureSpecification","name":"会员休息区","value":true}
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="鱼丹影院首页">
+      <span class="logo-mark" aria-hidden="true">YD</span>
+      鱼丹影院
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="page">首页</a></li>
+        <li><a href="#halls">放映厅</a></li>
+        <li><a href="#craft">精工体验</a></li>
+        <li><a href="#service">会员服务</a></li>
+        <li><a href="#news">影讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">精工放映 · 声学空间</span>
+        <h1 id="heroTitle">鱼丹影院：把每一次入场，做成可被记住的观影时刻</h1>
+        <p>鱼丹影院以稳定的高亮放映、经过调校的环绕声场和克制的灯光设计，重新梳理影院里的每一分钟。我们相信，真正好的放映体验不靠喧嚣，而靠画质的一致、声场的准确、座椅的舒适，以及服务里的分寸感。</p>
+        <div class="hero-actions">
+          <a class="btn accent" href="#halls">查看放映厅</a>
+          <a class="btn ghost" href="#service" style="color:#fff;border-color:rgba(255,255,255,.6)">会员权益</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12</strong><span>数字放映厅</span></div>
+          <div><strong>4K</strong><span>激光高亮放映</span></div>
+          <div><strong>7.1</strong><span>全景声影厅</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=900&q=70" alt="鱼丹影院放映厅内的银幕与阶梯式座椅，灯光处于柔和待场状态" loading="lazy" decoding="async">
+        <p>鱼丹影院标准厅：银幕增益与亮度按场次实时校准，场间以低照度引导灯衔接，避免入座时的视觉突兀。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="halls" aria-labelledby="hallsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">放映厅</span>
+        <h2 id="hallsTitle">按影片类型匹配的鱼丹影院影厅体系</h2>
+        <p>不同影片对亮度、声压和座椅排布的要求并不相同。鱼丹影院把影厅拆成几类标准化产品，再按排片灵活组合，让观众在购票前就能判断这一场适合自己。</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="影厅类型筛选">
+        <button class="tab active" data-filter="all" role="tab" aria-selected="true">全部影厅</button>
+        <button class="tab" data-filter="laser" role="tab" aria-selected="false">激光高亮</button>
+        <button class="tab" data-filter="immersive" role="tab" aria-selected="false">全景声</button>
+        <button class="tab" data-filter="intimate" role="tab" aria-selected="false">小厅精放</button>
+      </div>
+
+      <div class="grid-3" id="hallGrid">
+        <article class="card hall-card" data-cat="laser">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="鱼丹影院激光高亮厅的宽银幕与整齐排列的影厅座椅" loading="lazy" decoding="async">
+          <h3>激光高亮主厅</h3>
+          <p>面向大制作影片的主厅，银幕亮度均匀、暗部层次保留完整。鱼丹影院在这一厅采用恒定光源方案，避免长场次后半段亮度衰减带来的观感落差。</p>
+          <div class="like-row">
+            <button class="icon-btn like-btn" data-count="186">♥ 喜欢 <span>186</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card hall-card" data-cat="immersive">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=800&q=70" alt="鱼丹影院全景声影厅内的环绕音箱与观众席视角" loading="lazy" decoding="async">
+          <h3>全景声沉浸厅</h3>
+          <p>顶置与侧环绕音箱共同构成完整声场，鱼丹影院在这一厅把声压控制在舒适区间，让低频有力度但不压迫，适合动作片与音乐类影片。</p>
+          <div class="like-row">
+            <button class="icon-btn like-btn" data-count="242">♥ 喜欢 <span>242</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card hall-card" data-cat="intimate">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="鱼丹影院小厅精放空间的独立座椅与柔和通道灯" loading="lazy" decoding="async">
+          <h3>小厅精放空间</h3>
+          <p>六十座以下的小体量影厅，排距更宽、视线遮挡更少。鱼丹影院用它承接艺术片与重映场次，观众与银幕之间的距离被刻意缩短，细节更清楚。</p>
+          <div class="like-row">
+            <button class="icon-btn like-btn" data-count="131">♥ 喜欢 <span>131</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card hall-card" data-cat="laser">
+          <img src="https://images.unsplash.com/photo-1515940175183-6798529cb860?auto=format&fit=crop&w=800&q=70" alt="鱼丹影院放映机房的激光放映设备与散热结构" loading="lazy" decoding="async">
+          <h3>高帧率技术厅</h3>
+          <p>支持高帧率与更高对比度输出的技术厅，鱼丹影院为它配置了独立的放映机房散热与除尘方案，让设备在长时段排片中保持稳定状态。</p>
+          <div class="like-row">
+            <button class="icon-btn like-btn" data-count="154">♥ 喜欢 <span>154</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card hall-card" data-cat="immersive">
+          <img src="https://images.unsplash.com/photo-1507924538820-ede94a04019d?auto=format&fit=crop&w=800&q=70" alt="鱼丹影院观众厅的环绕声调校与吸音墙面细节" loading="lazy" decoding="async">
+          <h3>声学调校厅</h3>
+          <p>墙面吸音与扩散结构按实测数据布置，鱼丹影院在这里反复调整混响时间，让对白清晰、环境声自然，不用把音量开到刺耳。</p>
+          <div class="like-row">
+            <button class="icon-btn like-btn" data-count="98">♥ 喜欢 <span>98</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card hall-card" data-cat="intimate">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=70" alt="鱼丹影院亲子观影厅的宽排距座椅与低照度地灯" loading="lazy" decoding="async">
+          <h3>亲子友好厅</h3>
+          <p>为家庭观众准备的影厅，排距加宽、地面圆角处理、音量上限收紧。鱼丹影院在这类场次提供延时入场指引，减少中途走动对邻座的干扰。</p>
+          <div class="like-row">
+            <button class="icon-btn like-btn" data-count="117">♥ 喜欢 <span>117</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前筛选条件下暂无可展示的影厅，请切换类型查看。</p>
+    </div>
+  </section>
+
+  <section id="craft" aria-labelledby="craftTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">精工体验</span>
+        <h2 id="craftTitle">鱼丹影院如何把一次观影拆成可打磨的细节</h2>
+        <p>观影体验不是单一设备决定的。鱼丹影院把从入场到散场的过程拆成若干可控环节，每个环节都有对应的检查标准，目的只有一个：让观众不必操心影院本身。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">画</div>
+          <h3>画质一致性校准</h3>
+          <p>每场开映前检查银幕亮度、色温与镜头洁净度，鱼丹影院使用统一校准流程，让同一部影片在不同时段的观感尽量接近。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">声</div>
+          <h3>声场与对白平衡</h3>
+          <p>对白优先、环境声其次，低频不与中频争抢。鱼丹影院在全景声影厅保留人工复听环节，确认每个声道的存在感刚好合适。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">座</div>
+          <h3>视线与排距设计</h3>
+          <p>排距按最大身高差设置，避免前排遮挡字幕。鱼丹影院在选座页面标注最佳观赏区，方便第一次到店的观众快速决策。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">灯</div>
+          <h3>灯光过渡节奏</h3>
+          <p>入场灯、待场灯与散场灯采用不同的照度曲线，鱼丹影院让眼睛在明亮与黑暗之间有缓冲，减少入场时的摸索与不适。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">风</div>
+          <h3>新风与温湿度</h3>
+          <p>影厅按座位数配置新风量，鱼丹影院在长场次中段自动提升换气频率，保持二氧化碳浓度处于舒适范围，避免闷热与困倦。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">净</div>
+          <h3>清洁与巡检机制</h3>
+          <p>场间清洁按座位编号记录，扶手与杯架逐项擦拭。鱼丹影院把巡检结果纳入当日值班表，让卫生状况可追溯而非凭感觉。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="storyTitle">
+    <div class="container grid-2">
+      <div>
+        <span class="tag">品牌故事</span>
+        <h2 id="storyTitle" style="font-size:clamp(1.5rem,2.6vw,2.05rem);margin:.4rem 0 1rem">从一间小放映室开始的鱼丹影院</h2>
+        <p style="color:var(--ink-2)">鱼丹影院最初只是一间四十座的放映室，设备不算新，但调校很认真。那时团队发现，观众对影院的不满往往不在影片本身，而在亮度忽明忽暗、对白听不清、座椅太挤这些具体问题上。</p>
+        <p style="color:var(--ink-2)">于是鱼丹影院把问题逐条列成清单，从银幕亮度校准到排距设计，一项项改写。清单慢慢变长，影厅也一间间增加，最终形成今天这套以稳定和舒适为前提的放映标准。</p>
+        <p style="color:var(--ink-2)">我们并不追求把影院做成某种展示空间。鱼丹影院更愿意做一个可靠的选择：当观众想安静看完一部电影时，这里不会用多余的灯光、过响的音量或频繁的打扰来抢走注意力。</p>
+        <ul class="timeline" style="margin-top:1.4rem">
+          <li><span class="year">2019</span><span>鱼丹影院第一间小放映室投入使用，确立对白优先的调音原则。</span></li>
+          <li><span class="year">2021</span><span>引入激光高亮放映方案，建立每场开映前的画质检查流程。</span></li>
+          <li><span class="year">2023</span><span>完成全景声影厅改造，形成标准厅、沉浸厅、精放厅三类产品线。</span></li>
+          <li><span class="year">2025</span><span>鱼丹影院上线会员休息区与延时入场指引，优化家庭观众的服务动线。</span></li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1560169897-fc0cdbdfa4d5?auto=format&fit=crop&w=900&q=70" alt="鱼丹影院放映机房内工作人员正在检查放映设备的校准状态" loading="lazy" decoding="async" style="border-radius:var(--radius);box-shadow:var(--shadow)">
+        <p class="meta" style="margin-top:.8rem">鱼丹影院技术团队在开场前完成亮度与声压复核，确认本场参数无误后才启动放映。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="service" aria-labelledby="serviceTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">会员与服务</span>
+        <h2 id="serviceTitle">鱼丹影院会员权益与团体服务</h2>
+        <p>会员体系与团体服务围绕“少排队、好选座、有交代”三件事设计。鱼丹影院不设置需要反复计算的复杂规则，权益在购票页直接可见。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>个人会员</h3>
+          <p style="margin-bottom:.8rem">会员可提前进入选座页面，保留固定热门区域的座位，并在生日所在月份获得一次小厅精放场次的福利票。鱼丹影院会员的积分可直接抵扣票价，不设难以达成的最低消费门槛。</p>
+          <ul style="color:var(--ink-2);font-size:.95rem;padding-left:1.1rem;margin:0">
+            <li>优先选座与热门场次预留</li>
+            <li>积分按票面金额累计，可全额抵扣</li>
+            <li>会员休息区凭卡进入，提供免费冷热饮</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>团体包场</h3>
+          <p style="margin-bottom:.8rem">企业观影、品牌沙龙与社团活动可按场次包场。鱼丹影院提供独立入场通道、片前十分钟静音时段与定制字幕提示，让团体活动不打断其他场次的秩序。</p>
+          <ul style="color:var(--ink-2);font-size:.95rem;padding-left:1.1rem;margin:0">
+            <li>可指定影厅类型与放映参数</li>
+            <li>提供签到台与物料摆放区</li>
+            <li>活动结束后保留半小时交流时间</li>
+          </ul>
+        </div>
+      </div>
+      <div class="grid-2" style="margin-top:1.6rem">
+        <div class="card">
+          <h3>延时入场指引</h3>
+          <p>迟到观众由现场人员引导，在通道尽头的等候点短暂停留，待画面切换至低照度场景时统一入场。鱼丹影院用这种方式减少走动对邻座视线的干扰，也让迟到者不必在暗处摸索。</p>
+        </div>
+        <div class="card">
+          <h3>无障碍与陪护</h3>
+          <p>影厅预留轮椅席位与陪护座，通道宽度按双人并行设计。鱼丹影院在场次信息中标注是否有字幕与助听设备，方便需要的观众提前确认。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">影讯与动态</span>
+        <h2 id="newsTitle">鱼丹影院近期排片与体验动态</h2>
+        <p>这里汇总鱼丹影院的放映专题、设备升级与观众反馈处理进度。内容按时间更新，供常客快速了解近期变化。</p>
+      </div>
+
+      <div class="search-bar">
+        <label for="newsSearch" style="font-weight:600;font-size:.9rem">检索影讯</label>
+        <input id="newsSearch" type="search" placeholder="输入关键词，如 全景声、会员、排片" aria-describedby="searchHint">
+        <span id="searchHint" class="meta">输入后即时筛选下方动态。</span>
+      </div>
+
+      <div class="news-grid" id="newsGrid">
+        <article class="card news-card" data-keyword="全景声 声场 调校 放映">
+          <span class="date">2026年11月28日</span>
+          <h3>全景声影厅完成年度复听调校</h3>
+          <p>鱼丹影院技术团队对两间全景声影厅进行了全声道复听，重点修正顶置声道与侧环绕的衔接，动作片低频段的清晰度较上半年有明显提升。</p>
+        </article>
+        <article class="card news-card" data-keyword="排片 艺术片 小厅 重映">
+          <span class="date">2026年11月19日</span>
+          <h3>小厅精放空间增加艺术片重映场次</h3>
+          <p>应观众建议，鱼丹影院在每周四晚间安排一场小厅精放，优先排入修复版影片，座位数控制在六十座以内以保证可见的排距与视角。</p>
+        </article>
+        <article class="card news-card" data-keyword="会员 权益 积分 选座">
+          <span class="date">2026年11月10日</span>
+          <h3>会员积分抵扣规则简化上线</h3>
+          <p>鱼丹影院取消了分档抵扣的复杂度，积分按票面金额累计并可直接抵扣。购票页同步显示可抵扣额度，会员无需再去单独查询账户明细。</p>
+        </article>
+        <article class="card news-card" data-keyword="亮度 激光 校准 放映机">
+          <span class="date">2026年10月30日</span>
+          <h3>激光放映机年度保养完成</h3>
+          <p>主厅与高帧率技术厅的激光光源完成保养，镜头洁净度与亮度均匀性通过复检。鱼丹影院同时更新了每场开映前的检查表，新增暗场细节抽检项。</p>
+        </article>
+        <article class="card news-card" data-keyword="亲子 家庭 音量 座椅">
+          <span class="date">2026年10月21日</span>
+          <h3>亲子友好厅调整音量上限</h3>
+          <p>根据家庭观众反馈，鱼丹影院亲子友好厅的音量上限再次下调，同时加宽了前区排距，方便携带儿童座椅进入的观众入座。</p>
+        </article>
+        <article class="card news-card" data-keyword="包场 团体 企业 活动">
+          <span class="date">2026年10月12日</span>
+          <h3>团体包场新增静音片前时段</h3>
+          <p>鱼丹影院在包场流程中加入片前十分钟静音时段，便于主办方进行简短说明而不影响周边场次。相关流程说明已在包场咨询页面同步更新。</p>
+        </article>
+      </div>
+      <p class="empty-tip" id="newsEmpty">没有匹配的影讯，请尝试其他关键词。</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">订阅鱼丹影院影讯，提前知道下一场排片</h2>
+          <p>留下联系方式，我们会在每周排片发布前发送一次简讯，包含影厅类型标注、最佳观赏区提示与会员可用积分提醒。</p>
+          <form id="subscribeForm">
+            <input type="email" id="subEmail" placeholder="请输入常用邮箱" aria-label="邮箱地址" required>
+            <button class="btn accent" type="submit">订阅影讯</button>
+          </form>
+          <p class="form-note" id="formNote" role="status"></p>
+        </div>
+        <div>
+          <p style="color:#e8f4f6;margin:0">服务时间：周一至周日 09:00–23:30</p>
+          <p style="color:#e8f4f6;margin:.4rem 0 0">影厅地址：浙江杭州滨江区江陵路188号 鱼丹影院</p>
+          <p style="color:#e8f4f6;margin:.4rem 0 0">咨询电话：400-800-1666</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2 id="faqTitle">关于鱼丹影院的常见疑问</h2>
+        <p>以下问题整理自观众在购票与入场环节的高频提问，点击即可展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">鱼丹影院不同影厅该怎么选？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>动作片与音乐类影片建议选择全景声沉浸厅；追求画面细节与暗部层次的主厅为激光高亮厅；艺术片、修复版与重映场次优先安排在六十座以下的小厅精放空间。购票页会标注影厅类型与最佳观赏区。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">迟到还能入场吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以入场。鱼丹影院采用延时入场指引，迟到观众由现场人员引导至通道等候点，待画面切至低照度场景时统一入座，以减少对邻座视线的干扰。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">会员积分的计算方法是什么？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>积分按票面金额累计，抵扣时可直接用于票价，不设分档门槛。购票结算页会显示当前可抵扣额度，无需另行查询账户明细。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以携带食物进入影厅吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>鱼丹影院允许携带包装食品与带盖饮品入场，气味浓烈的食物请在前厅食用。影厅内扶手设有杯架，请避免在放映过程中反复开合包装。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">团体包场需要提前多久预约？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>建议提前七个工作日联系咨询，以便安排影厅类型、放映参数与物料摆放区。包场流程包含片前静音时段与活动后半小时交流时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">影厅内温度和空气如何？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>影厅按座位数配置新风量，长场次中段会自动提升换气频率。鱼丹影院同时在通道侧设置温湿度监测点，值班人员会按现场反馈及时调整。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>鱼丹影院</h4>
+        <p style="font-size:.92rem;margin:0 0 .6rem">精工放映与声学体验品牌影院，专注把每一次入场做成稳定、舒适的观影时刻。</p>
+        <p style="font-size:.92rem;margin:0">浙江杭州滨江区江陵路188号</p>
+      </div>
+      <div>
+        <h4>影厅</h4>
+        <ul>
+          <li><a href="#halls">激光高亮主厅</a></li>
+          <li><a href="#halls">全景声沉浸厅</a></li>
+          <li><a href="#halls">小厅精放空间</a></li>
+          <li><a href="#halls">亲子友好厅</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <ul>
+          <li><a href="#service">个人会员权益</a></li>
+          <li><a href="#service">团体包场咨询</a></li>
+          <li><a href="#craft">精工体验标准</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li><a href="tel:4008001666">400-800-1666</a></li>
+          <li><a href="#news">影讯与动态</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 鱼丹影院 保留所有权利</span>
+      <span>更新于 2026年12月3日 · 鱼丹影院放映与体验页面</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){mainNav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var tabs=document.querySelectorAll('.tab');
+  var hallCards=document.querySelectorAll('#hallGrid .hall-card');
+  var emptyTip=document.getElementById('emptyTip');
+  tabs.forEach(function(tab){
+    tab.addEventListener('click',function(){
+      tabs.forEach(function(t){t.classList.remove('active');t.setAttribute('aria-selected','false');});
+      tab.classList.add('active');tab.setAttribute('aria-selected','true');
+      var f=tab.getAttribute('data-filter');
+      var shown=0;
+      hallCards.forEach(function(c){
+        var ok=(f==='all'||c.getAttribute('data-cat')===f);
+        c.style.display=ok?'':'none';
+        if(ok)shown++;
+      });
+      emptyTip.style.display=shown?'none':'block';
+    });
+  });
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base=parseInt(btn.getAttribute('data-count'),10);
+    var span=btn.querySelector('span');
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      span.textContent=liked?base+1:base;
+      btn.firstChild.nodeValue=liked?'♥ 已喜欢 ':'♥ 喜欢 ';
+      showToast(liked?'已加入喜欢':'已取消喜欢');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已收藏该影厅':'已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('#faqList .faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var newsSearch=document.getElementById('newsSearch');
+  var newsCards=document.querySelectorAll('#newsGrid .news-card');
+  var newsEmpty=document.getElementById('newsEmpty');
+  newsSearch.addEventListener('input',function(){
+    var kw=newsSearch.value.trim().toLowerCase();
+    var shown=0;
+    newsCards.forEach(function(c){
+      var text=(c.textContent+' '+c.getAttribute('data-keyword')).toLowerCase();
+      var ok=!kw||text.indexOf(kw)>-1;
+      c.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    newsEmpty.style.display=shown?'none':'block';
+  });
+
+  var form=document.getElementById('subscribeForm');
+  var note=document.getElementById('formNote');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('subEmail').value.trim();
+    if(!email||email.indexOf('@')<1){
+      note.textContent='请填写有效的邮箱地址。';
+      return;
+    }
+    note.textContent='订阅成功，排片简讯将发送至 '+email+'。';
+    showToast('已订阅鱼丹影院影讯');
+    form.reset();
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>500);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
