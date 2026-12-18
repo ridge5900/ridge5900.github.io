@@ -1,0 +1,777 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>输一次少一件衣服_穿衣打卡挑战_自律减肥游戏</title>
+<meta name="description" content="输一次少一件衣服是一款以自律打卡为核心的趣味挑战游戏，记录每日目标完成情况，输一次少一件衣服，用游戏化方式养成坚持习惯，帮助减脂塑形。">
+<meta name="keywords" content="输一次少一件衣服,穿衣打卡挑战,自律减肥游戏,每日目标打卡">
+<link rel="canonical" href="https://www.shaoyijian.club/">
+<meta property="og:title" content="输一次少一件衣服_穿衣打卡挑战_自律减肥游戏">
+<meta property="og:description" content="用游戏化打卡完成每日自律目标，输一次少一件衣服，把坚持变成看得见的成就感。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "输一次少一件衣服",
+  "url": "https://www.shaoyijian.club/",
+  "description": "输一次少一件衣服是一款趣味自律打卡平台，通过每日目标记录、挑战机制与社群陪伴，帮助用户养成坚持习惯。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.shaoyijian.club/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "输一次少一件衣服",
+  "url": "https://www.shaoyijian.club/",
+  "logo": "https://www.shaoyijian.club/logo.png",
+  "foundingDate": "2024-03-01",
+  "sameAs": ["https://weibo.com/shaoyijian", "https://www.douyin.com/shaoyijian"]
+}
+</script>
+<style>
+:root{
+  --brand:#2f6f6b;
+  --brand-dark:#1d4a47;
+  --brand-soft:#e3f0ee;
+  --accent:#d9743f;
+  --accent-soft:#fbeade;
+  --ink:#1f2a2a;
+  --ink-2:#4a5b5a;
+  --line:#d6e2e0;
+  --bg:#f5faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(29,74,71,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+::selection{background:var(--brand);color:#fff}
+.container{width:92%;max-width:1160px;margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.25rem;font-weight:800;color:var(--brand-dark);letter-spacing:.5px;white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:.4rem .7rem;font-size:1.1rem;cursor:pointer;
+}
+.nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);
+  font-weight:600;font-size:.95rem;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#e6f3f1 0%,#f7fbfa 55%,#fbeade 100%);
+  padding:clamp(2.2rem,5vw,4.2rem) 0 clamp(2rem,4vw,3rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.badge{
+  display:inline-block;background:#fff;color:var(--brand-dark);border:1px solid var(--line);
+  border-radius:999px;padding:.25rem .85rem;font-size:.8rem;font-weight:700;letter-spacing:.4px;
+  box-shadow:var(--shadow);
+}
+.hero h1{
+  font-size:clamp(1.9rem,1.2rem + 3vw,3.1rem);
+  line-height:1.25;margin:.9rem 0 .7rem;color:var(--brand-dark);letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);margin:0 0 1.4rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-block;padding:.7rem 1.45rem;border-radius:999px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.98rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,111,107,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--brand);}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:0 18px 44px rgba(29,74,71,.18);aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:flex;gap:1.4rem;margin-top:1.6rem;flex-wrap:wrap}
+.hero-stats div{font-size:.86rem;color:var(--ink-2)}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--brand-dark)}
+
+/* sections */
+section{padding:clamp(2.2rem,4.5vw,3.8rem) 0}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+.section-head h2{
+  font-size:clamp(1.4rem,1.05rem + 1.4vw,2.05rem);color:var(--brand-dark);
+  margin:0 0 .6rem;line-height:1.35;
+}
+.section-head p{margin:0;color:var(--ink-2)}
+.kicker{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:1.6px;text-transform:uppercase}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(29,74,71,.14);border-color:var(--brand)}
+.card h3{margin:.2rem 0 .5rem;font-size:1.1rem;color:var(--brand-dark)}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:1.3rem;font-weight:800;margin-bottom:.6rem;
+}
+.card .num{font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:1px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{
+  background:#fff;border-left:4px solid var(--brand);border-radius:10px;padding:1.1rem 1.1rem 1.1rem 1.2rem;
+  box-shadow:var(--shadow);cursor:default;transition:background .2s,transform .2s;
+}
+.step:hover{background:var(--brand-soft);transform:translateX(4px)}
+.step h3{margin:.2rem 0 .4rem;font-size:1.02rem;color:var(--brand-dark)}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.5rem;font-weight:800;color:var(--brand);opacity:.55;display:block;line-height:1;
+}
+
+/* challenge list / filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;margin-bottom:1.2rem}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;align-items:center}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.55rem 1rem;font-size:.92rem;
+  width:min(240px,60vw);background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px}
+.post-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);transition:transform .2s,border-color .2s}
+.post-card:hover{transform:translateY(-4px);border-color:var(--brand)}
+.post-card h3{margin:.5rem 0 .5rem;font-size:1.08rem;color:var(--brand-dark);line-height:1.45}
+.post-meta{font-size:.8rem;color:var(--ink-2);display:flex;gap:.7rem;flex-wrap:wrap;align-items:center}
+.tag{background:var(--accent-soft);color:#a54e22;border-radius:6px;padding:.1rem .5rem;font-size:.76rem;font-weight:700}
+.post-card p{font-size:.92rem;color:var(--ink-2);margin:.5rem 0 .9rem}
+.post-actions{display:flex;gap:.7rem;flex-wrap:wrap;border-top:1px dashed var(--line);padding-top:.8rem}
+.act{
+  background:transparent;border:1px solid var(--line);border-radius:999px;padding:.32rem .8rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:all .18s;font-weight:600;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.act.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.act.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+  box-shadow:var(--shadow);
+}
+details[open]{border-color:var(--brand)}
+summary{cursor:pointer;font-weight:700;color:var(--brand-dark);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:800;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:.7rem 0 0;color:var(--ink-2);font-size:.94rem}
+
+/* quote / news */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.news{background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);transition:transform .2s}
+.news:hover{transform:translateY(-5px)}
+.news img{aspect-ratio:16/9;object-fit:cover}
+.news-body{padding:1.05rem}
+.news-body h3{font-size:1rem;margin:.35rem 0 .4rem;color:var(--brand-dark);line-height:1.45}
+.news-body p{font-size:.88rem;color:var(--ink-2);margin:0}
+
+/* CTA band */
+.cta{background:linear-gradient(120deg,var(--brand-dark),var(--brand));color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,3rem);text-align:center}
+.cta h2{font-size:clamp(1.35rem,1rem + 1.4vw,2rem);margin:0 0 .7rem;color:#fff}
+.cta p{color:rgba(255,255,255,.88);max-width:44em;margin:0 auto 1.4rem}
+.cta .btn-ghost{background:#fff;color:var(--brand-dark);border-color:#fff}
+.cta .btn-ghost:hover{background:var(--brand-soft)}
+
+/* footer */
+.site-footer{background:#12302e;color:#cfe0de;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{color:#cfe0de;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.9rem;color:#a9c2bf;margin:0}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#9ab5b2;text-align:center}
+
+/* toast + modal + top */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(18,48,46,.55);display:none;place-items:center;z-index:150;padding:1rem;
+}
+.modal.show{display:grid}
+.modal-box{background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.28)}
+.modal-box h3{margin:0 0 .8rem;color:var(--brand-dark)}
+.modal-box p{color:var(--ink-2);font-size:.93rem}
+.modal-box .close{margin-top:1rem}
+.to-top{
+  position:fixed;right:18px;bottom:20px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.2rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(47,111,107,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .news-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{width:100%}
+  .nav ul{
+    display:none;flex-direction:column;gap:.25rem;padding:.6rem 0 .2rem;
+  }
+  .nav ul.open{display:flex}
+  .nav a{padding:.6rem .9rem}
+  .header-inner{flex-wrap:wrap}
+  .grid-3,.grid-2,.grid-4,.steps,.news-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+  .foot-grid{grid-template-columns:1fr}
+  .toolbar{flex-direction:column;align-items:flex-start}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">输一次<span>少一件衣服</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">玩法介绍</a></li>
+        <li><a href="#why">为什么坚持</a></li>
+        <li><a href="#steps">挑战流程</a></li>
+        <li><a href="#challenges">挑战广场</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">自律打卡 · 趣味挑战 · 社群陪伴</span>
+        <h1 id="heroTitle">输一次少一件衣服，让坚持这件事<em>有迹可循</em></h1>
+        <p class="lead">输一次少一件衣服是一款把日常目标变成游戏的打卡工具。每天为自己设一个必做项，完成了盖章，没完成就"少一件衣服"。听起来轻松，坚持下来却格外有分量。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#challenges">进入挑战广场</a>
+          <a class="btn btn-ghost" href="#steps">查看挑战流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128,600+</strong>累计打卡人次</div>
+          <div><strong>4.8</strong>平均挑战满意度</div>
+          <div><strong>23 天</strong>平均坚持周期</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=1200&q=70" alt="一位用户在晨跑途中查看手机上的输一次少一件衣服打卡记录" loading="eager" width="1200" height="900">
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">游戏规则</span>
+        <h2 id="introTitle">输一次少一件衣服，到底是什么玩法</h2>
+        <p>它并不是真正的惩罚，而是一种把"延迟满足"具象化的心理机制。我们把每天的坚持计作一次胜出，把一次放弃计作一次"少一件衣服"，用可视化的累积让人舍不得轻易放弃。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon">1</div>
+          <span class="num">规则核心</span>
+          <h3>一次目标，一次结算</h3>
+          <p>每天只设一个最想完成的动作，例如晨跑三公里、阅读三十页、早睡一小时。完成即为胜出，未完成则计为一次"少一件衣服"，记录当天如实结算。</p>
+        </article>
+        <article class="card">
+          <div class="icon">2</div>
+          <span class="num">可视化</span>
+          <h3>用图鉴看坚持</h3>
+          <p>每完成一次胜出，衣柜图鉴里会多添一枚衣物标签；每次失败则点亮一件"待赎回"的空格，直观看到自己离完整衣柜还有多远，动力来自看得见。</p>
+        </article>
+        <article class="card">
+          <div class="icon">3</div>
+          <span class="num">社群联动</span>
+          <h3>结伴打卡更稳</h3>
+          <p>可以建立三到五人的小组，每天互相确认。输一次少一件衣服的规则在小组里公开可见，大家都清楚彼此进度，氛围比独自硬扛更容易维持。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="why" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);" aria-labelledby="whyTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">底层逻辑</span>
+        <h2 id="whyTitle">为什么"输一次少一件衣服"比普通打卡更持久</h2>
+        <p>对大多数人而言，半途而废并不是意志力问题，而是反馈太慢。把每一次微小的成功和失败都兑现成看得见的累积，是这款玩法最朴素也最有效的设计。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>损失厌恶让行动更有分量</h3>
+          <p>心理学上，同等数量的损失带来的情绪强度常常高于获得。输一次少一件衣服把"没做"变成可量化的账面减少，人们会更认真地对待今天的这一件事，而不是把所有期待留给明天。</p>
+        </article>
+        <article class="card">
+          <h3>小目标降低启动成本</h3>
+          <p>多数放弃都发生在前三分钟。挑战广场里的每个项目都只要求一个极小的动作，五分钟阅读、十分钟拉伸、一杯清水。门槛足够低，才可能在疲惫的工作日里也完成。</p>
+        </article>
+        <article class="card">
+          <h3>连续记录形成身份认同</h3>
+          <p>当胜出天数累积到一定规模，打卡这件事就从"要完成的任务"变成"我是这样的人"。输一次少一件衣服连续记录三十天后，很多人描述自己不再需要提醒，而是自然而然去做。</p>
+        </article>
+        <article class="card">
+          <h3>可见的同伴制造责任感</h3>
+          <p>小组里每个人的衣柜进度都公开显示，今天谁少了一件衣服一目了然。公开承诺的社会压力并不沉重，反而能让人在动摇的时刻多想两秒，然后还是起身去做。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps" aria-labelledby="stepsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">上手路径</span>
+        <h2 id="stepsTitle">四步开始你的第一次挑战</h2>
+        <p>从注册到拿到第一枚胜出标记，全过程通常不超过五分钟。无论你选的是晨跑、阅读还是戒掉深夜刷手机，流程都是一样的。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>选定一件事</h3>
+          <p>只选一件，且这件事必须能在十五分钟内完成。贪多是失败的起点，输一次少一件衣服的规则对"多而全"并不友好。</p>
+        </article>
+        <article class="step">
+          <h3>设定结算时间</h3>
+          <p>为每天的动作定一个明确截止时刻，例如晚上十点前。到点自动结算，避免模糊地带带来的自我辩解。</p>
+        </article>
+        <article class="step">
+          <h3>每日确认打卡</h3>
+          <p>完成后点击胜出，未完成则如实标记。系统会同步更新衣柜图鉴，记录连续天数与阶段排名。</p>
+        </article>
+        <article class="step">
+          <h3>组队与复盘</h3>
+          <p>每周查看一次自己的失误分布，找出最容易失守的日子。输一次少一件衣服的意义，在于让人看清阻碍究竟在哪里。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="challenges" aria-labelledby="challengesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">挑战广场</span>
+        <h2 id="challengesTitle">此刻正在进行的挑战项目</h2>
+        <p>按分类筛选，或用搜索框查找你感兴趣的项目。每一个项目都遵循输一次少一件衣服的结算规则，参与人数为近期活跃成员统计。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="挑战分类筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="运动" aria-pressed="false">运动</button>
+          <button class="chip" data-filter="阅读" aria-pressed="false">阅读</button>
+          <button class="chip" data-filter="作息" aria-pressed="false">作息</button>
+          <button class="chip" data-filter="饮食" aria-pressed="false">饮食</button>
+        </div>
+        <div class="search-box">
+          <label for="challengeSearch" style="position:absolute;left:-9999px">搜索挑战项目</label>
+          <input id="challengeSearch" type="search" placeholder="搜索挑战名称或关键词" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="challengeGrid">
+
+        <article class="post-card" data-cat="运动" data-title="晨跑三公里打卡营">
+          <div class="post-meta"><span class="tag">运动</span><span>已进行第 42 周</span></div>
+          <h3>晨跑三公里打卡营</h3>
+          <p>每天清晨完成三公里慢跑并记录配速，未完成即计一次失手。营内成员会互相发送晨跑照片，输一次少一件衣服的规则从周一连续计算。</p>
+          <div class="post-actions">
+            <button class="act like" type="button" aria-label="为晨跑三公里打卡营点赞">赞 <span class="like-count">328</span></button>
+            <button class="act save" type="button" aria-pressed="false">收藏</button>
+            <button class="act share" type="button">分享</button>
+          </div>
+        </article>
+
+        <article class="post-card" data-cat="阅读" data-title="每天二十页读书计划">
+          <div class="post-meta"><span class="tag">阅读</span><span>已进行第 18 周</span></div>
+          <h3>每天二十页读书计划</h3>
+          <p>阅读二十页并写一句话笔记。项目提供月度书单，失手的成员需要在下一次的衣柜空格里填入想赎回的书名，形成找回的动力。</p>
+          <div class="post-actions">
+            <button class="act like" type="button" aria-label="为每天二十页读书计划点赞">赞 <span class="like-count">215</span></button>
+            <button class="act save" type="button" aria-pressed="false">收藏</button>
+            <button class="act share" type="button">分享</button>
+          </div>
+        </article>
+
+        <article class="post-card" data-cat="作息" data-title="二十三点点睡前关机">
+          <div class="post-meta"><span class="tag">作息</span><span>已进行第 27 周</span></div>
+          <h3>二十三点前关机挑战</h3>
+          <p>睡前一小时放下屏幕，做拉伸或写下明天三件事。熬夜一次就算失手，次日清晨的打卡按钮会显示为灰色。坚持满三十天可获得夜间模式徽章。</p>
+          <div class="post-actions">
+            <button class="act like" type="button" aria-label="为二十三点前关机挑战点赞">赞 <span class="like-count">462</span></button>
+            <button class="act save" type="button" aria-pressed="false">收藏</button>
+            <button class="act share" type="button">分享</button>
+          </div>
+        </article>
+
+        <article class="post-card" data-cat="饮食" data-title="戒掉含糖饮料三十天">
+          <div class="post-meta"><span class="tag">饮食</span><span>已进行第 11 周</span></div>
+          <h3>戒掉含糖饮料三十天</h3>
+          <p>以清水或无糖茶替代所有含糖饮品，每天记录饮水量。小组会统计全体失手次数，输一次少一件衣服的进度条会上移一格，视觉效果非常直观。</p>
+          <div class="post-actions">
+            <button class="act like" type="button" aria-label="为戒掉含糖饮料三十天点赞">赞 <span class="like-count">176</span></button>
+            <button class="act save" type="button" aria-pressed="false">收藏</button>
+            <button class="act share" type="button">分享</button>
+          </div>
+        </article>
+
+        <article class="post-card" data-cat="运动" data-title="十分钟拉伸修复计划">
+          <div class="post-meta"><span class="tag">运动</span><span>已进行第 9 周</span></div>
+          <h3>十分钟拉伸修复计划</h3>
+          <p>面向久坐人群的轻度动作，午休或睡前都能完成。动作清单由社区成员共同整理，失手记录不超过三次即可保留连续徽章。</p>
+          <div class="post-actions">
+            <button class="act like" type="button" aria-label="为十分钟拉伸修复计划点赞">赞 <span class="like-count">241</span></button>
+            <button class="act save" type="button" aria-pressed="false">收藏</button>
+            <button class="act share" type="button">分享</button>
+          </div>
+        </article>
+
+        <article class="post-card" data-cat="饮食" data-title="早餐不跳过计划">
+          <div class="post-meta"><span class="tag">饮食</span><span>已进行第 33 周</span></div>
+          <h3>早餐不跳过计划</h3>
+          <p>每天九点前完成一份有蛋白质的早餐并拍照存档。长期失手的成员会被提醒检查作息安排，输一次少一件衣服的衣柜空格也会提醒复位日期。</p>
+          <div class="post-actions">
+            <button class="act like" type="button" aria-label="为早餐不跳过计划点赞">赞 <span class="like-count">307</span></button>
+            <button class="act save" type="button" aria-pressed="false">收藏</button>
+            <button class="act share" type="button">分享</button>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有找到匹配的挑战项目，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <section id="news" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">社区动态</span>
+        <h2 id="newsTitle">关于坚持这件事的最新分享</h2>
+        <p>来自挑战广场的观察与数据，帮助你在做决定前了解其他人的真实进程。以下内容按发布时间排列。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=70" alt="参与者在户外进行晨跑训练，记录当天的打卡进度" loading="lazy" width="800" height="450">
+          <div class="news-body">
+            <div class="post-meta"><span class="tag">观察</span><span>2026年11月</span></div>
+            <h3>连续打卡者的共同点其实只有一个</h3>
+            <p>在统计了三个季度的高活跃用户后，我们发现共同点并非时间安排，而是他们都把当天动作固定在同一个场景里。场景触发比意志力可靠得多。</p>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=70" alt="书桌上摊开的书本与笔记，对应每日阅读打卡的记录" loading="lazy" width="800" height="450">
+          <div class="news-body">
+            <div class="post-meta"><span class="tag">分享</span><span>2026年11月</span></div>
+            <h3>阅读打卡满一百天后，他们改了什么</h3>
+            <p>不少成员在完成百日后主动提高页数上限，也有人把固定时长换成固定页数。输一次少一件衣服的规则给了一个稳定的复盘点，而不是给人压力。</p>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1505576399279-565b52d4ac71?auto=format&fit=crop&w=800&q=70" alt="夜晚桌面放置的水杯与手机，代表睡前关机打卡场景" loading="lazy" width="800" height="450">
+          <div class="news-body">
+            <div class="post-meta"><span class="tag">解析</span><span>2026年12月</span></div>
+            <h3>为什么工作日最容易出现失手记录</h3>
+            <p>数据显示周二与周四的失手率最高，通常与加班和临时会议相关。建议提前为这两个晚上准备一个五分钟即可完成的备用动作，避免整条连续记录中断。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta">
+        <h2 id="ctaTitle">今天就少一件衣服，也可以只做一件小事</h2>
+        <p>输一次少一件衣服的魅力在于低成本起步与长期可见的结果。选一个挑战，设好结算时间，把今天这一格点亮，剩下的交给记录去完成。</p>
+        <a class="btn btn-ghost" href="#challenges">立刻挑选挑战</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">答疑</span>
+        <h2 id="faqTitle">常见问题解答</h2>
+        <p>关于规则、数据与使用方式的高频疑问，如有其他问题可通过页面底部邮箱反馈。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>输一次少一件衣服真的会扣掉衣服吗？</summary>
+          <p>不会。这里的"少一件衣服"是衣柜图鉴里的抽象计数，用来代表一次未完成的记录，并不涉及任何实物操作。它的作用是把抽象的放弃变成看得见的进度变化。</p>
+        </details>
+        <details>
+          <summary>一天可以做多个目标吗？</summary>
+          <p>可以添加，但建议新手只保留一个。规则设计上鼓励单点突破，目标过多时失手概率会大幅上升，衣柜空格也会迅速变多，反而削弱坚持下去的动力。</p>
+        </details>
+        <details>
+          <summary>忘记打卡可以补记吗？</summary>
+          <p>支持在次日中午前补记一次，但补记会在记录上留下标记，方便复盘时区分真实完成与事后补录。连续徽章会照常计算，长期补记会影响阶段排名。</p>
+        </details>
+        <details>
+          <summary>小组数据是否公开？</summary>
+          <p>仅在加入的小组内可见，默认不对外展示。你可以随时退出小组或隐藏自己的衣柜进度，个人页面默认只展示连续天数与阶段徽章。</p>
+        </details>
+        <details>
+          <summary>连续记录中断后需要重头开始吗？</summary>
+          <p>不需要。系统保留历史最高连续天数，中断后仅当期连续计数归零。很多成员在中断一到两天后回归，最终坚持的时间反而比第一次更久。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>输一次少一件衣服</h4>
+        <p>一个把日常目标变成游戏的打卡平台，用胜出与失手的可视化记录，陪伴每一位想要长期坚持的人。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">玩法介绍</a></li>
+          <li><a href="#why">为什么坚持</a></li>
+          <li><a href="#steps">挑战流程</a></li>
+          <li><a href="#challenges">挑战广场</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#challenges">挑选挑战项目</a></li>
+          <li><a href="#faq">查看常见问题</a></li>
+          <li><a href="#news">阅读社区动态</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <p>邮箱：hello@shaoyijian.club<br>工作时间：周一至周五 9:00–18:00</p>
+      </div>
+    </div>
+    <div class="copyright">© 2026 输一次少一件衣服 · 自律打卡挑战平台 · 保留所有权利</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">分享提示</h3>
+    <p id="modalBody">复制本页链接发送给朋友，邀请对方一起加入挑战，输一次少一件衣服的坚持会更有意思。</p>
+    <button class="btn btn-primary close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.querySelector('#mainNav ul');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('#mainNav a');
+  function highlight(){
+    var y = window.scrollY + 120, current = '';
+    sections.forEach(function(s){
+      if(s.offsetTop <= y) current = s.id;
+    });
+    navLinks.forEach(function(a){
+      var match = a.getAttribute('href') === '#' + current;
+      if(match) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 模态框 */
+  var modal = document.getElementById('modal');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(text){
+    modalBody.textContent = text;
+    modal.classList.add('show');
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('show');
+  });
+
+  /* 分类筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var searchInput = document.getElementById('challengeSearch');
+  var cards = document.querySelectorAll('#challengeGrid .post-card');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catMatch = (activeFilter === 'all') || (card.dataset.cat === activeFilter);
+      var textMatch = !q || card.dataset.title.toLowerCase().indexOf(q) > -1 || card.textContent.toLowerCase().indexOf(q) > -1;
+      var show = catMatch && textMatch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 / 分享 */
+  document.querySelectorAll('#challengeGrid .post-card').forEach(function(card){
+    var likeBtn = card.querySelector('.like');
+    var countEl = card.querySelector('.like-count');
+    var saveBtn = card.querySelector('.save');
+    var shareBtn = card.querySelector('.share');
+    var title = card.dataset.title;
+
+    likeBtn.addEventListener('click', function(){
+      var liked = likeBtn.classList.toggle('liked');
+      var n = parseInt(countEl.textContent, 10);
+      countEl.textContent = liked ? n + 1 : n - 1;
+      showToast(liked ? '已为「' + title + '」点赞' : '已取消点赞');
+    });
+
+    saveBtn.addEventListener('click', function(){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已收藏「' + title + '」，可在个人页查看' : '已取消收藏');
+    });
+
+    shareBtn.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + '#challenges';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，分享给朋友一起打卡吧');
+        }).catch(function(){
+          openModal('复制未成功，请手动复制当前页面地址，邀请朋友一起参加「' + title + '」。');
+        });
+      } else {
+        openModal('当前浏览器不支持自动复制，请手动复制地址栏链接，邀请朋友参加「' + title + '」。');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
